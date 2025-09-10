@@ -1,0 +1,82 @@
+.sell-container {
+  width: 100%;
+  padding: 40px 20px;
+  background-color: lightgrey;
+}
+
+.sellh1 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.sell-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 50px;
+  /* background-color: whitesmoke; */
+  /* gap: 20px; */
+  flex-wrap: wrap;
+  padding: 20px 70px;
+  justify-items: center;
+}
+
+.sell-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 5px 4px 12px lightgoldenrodyellow;
+  transition: transform 0.2s ease-in-out;
+  width: 100%;
+  max-width: 250px;
+  text-align: center;
+}
+
+.sell-item:hover {
+  transform: translateY(-8px);
+}
+
+.sell-img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.sell-item h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 8px 0;
+  color: #444;
+}
+
+.stars {
+  display: flex;
+  justify-content: center;
+  margin: 6px 0;
+  gap: 4px;
+}
+
+
+.stars img {
+  width: 18px;
+  height: 18px;
+}
+
+.sell-item h6 {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #e63946;
+  margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sell-content {
+    padding: 10px 20px;
+    gap: 30px;
+  }
+}

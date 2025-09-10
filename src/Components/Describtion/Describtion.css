@@ -1,0 +1,18 @@
+.describtionbox{
+    margin-top: 40px;
+    padding: 10px 120px;
+}
+.describtionbox-navigator{
+    display: flex;
+   
+}
+.describtionbox-nav-box{
+     border: 1px solid grey;
+    font-weight: 700;
+    padding: 10px;
+}
+.describtionbox-describtion{
+    border: 1px solid grey;
+    padding: 30px;
+    margin-bottom: 30px;
+}

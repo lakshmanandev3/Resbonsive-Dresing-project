@@ -1,0 +1,20 @@
+.item{
+    width: 350px;
+    gap: 20px;
+}
+.item-prices{
+    display: flex;
+    gap: 20px;
+}
+.item-price-new{
+    color: grey;
+    font-weight: 700;
+}
+.item-price-old{
+    color: lightgray;
+    font-weight: 200px;
+}
+.item:hover{
+    transform: scale(1.05);
+    transition: .6s;
+}

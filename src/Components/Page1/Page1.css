@@ -1,0 +1,251 @@
+/* .page1-container{
+        padding: 20px 70px;
+       height: 100vh;
+       background-color: lightgrey;
+       display: flex;
+}
+.left-page{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.right-page{
+    width: 50%;
+    
+}
+h1{
+    font-weight: bolder;
+    color: orangered;
+}
+.page1-button{
+    background-color: orangered;
+    border: none;
+    width: 100px;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+.page1-button:hover{
+           box-shadow: 5px 2px 10px 1px;
+
+}
+.left-page-comp{
+    margin-top: 30px;
+    display: flex;
+}
+.left-page-content{
+    width: 200px;
+    height: 90px;
+    border: 1px solid gainsboro;
+    font-weight: 900;
+    text-align: center;
+    align-content: center;
+    
+}
+.left-page-content:hover{
+    box-shadow: 1px 1px 10px 1px;
+    transition: .8s ;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+p{
+    font-size: small;
+    font-weight: 10;
+}
+.page1-left-img{
+    width: 50%;
+    height: 100vh;
+}
+.right-page{
+   
+}
+.page1-footer{
+    width: 100%;
+    height: 80px;
+    background-color: orangered;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: white;
+} */
+
+
+
+
+.page1-container {
+  padding: 20px 70px;
+  min-height: 100vh;
+  background-color: lightgrey;
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: space-between;
+  align-items: center;
+  /* flex-wrap: wrap;  */
+  gap: 20px;
+}
+
+.left-page {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.right-page {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-weight: bolder;
+  color: orangered;
+  margin: 5px 0;
+}
+
+p {
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 10px;
+  color: #333;
+}
+
+.page1-button {
+  background-color: orangered;
+  border: none;
+  width: 150px;
+  height: 45px;
+  cursor: pointer;
+  border-radius: 40px;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.page1-button:hover {
+  box-shadow: 5px 2px 10px 1px rgba(0, 0, 0, 0.2);
+}
+
+.left-page-comp {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.left-page-content {
+  flex: 1 1 150px;
+  min-width: 150px;
+  height: 90px;
+  border: 1px solid gainsboro;
+  font-weight: 900;
+  text-align: center;
+  align-content: center;
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.left-page-content:hover {
+  box-shadow: 1px 1px 10px 1px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.page1-left-img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.page1-footer {
+  width: 100%;
+  min-height: 80px;
+  background-color: orangered;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  color: white;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+}
+
+/* =============================== */
+/* 🔽 Responsive Breakpoints       */
+/* =============================== */
+
+/* Tablets (<=1024px) */
+@media (max-width: 1024px) {
+  .page1-container {
+    padding: 20px 40px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left-page, 
+  .right-page {
+    width: 100%;
+  }
+
+  .left-page {
+    align-items: center;
+  }
+
+  .page1-left-img {
+    max-width: 400px;
+  }
+}
+
+/* Mobiles (<=768px) */
+@media (max-width: 768px) {
+  .page1-container {
+    padding: 15px;
+    gap: 30px;
+  }
+
+  h1 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  p {
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .page1-button {
+    width: 100%;
+    max-width: 220px;
+    margin: 15px auto;
+  }
+
+  .left-page-comp {
+    justify-content: center;
+  }
+
+  .left-page-content {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    padding: 15px;
+  }
+
+  .page1-footer {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+  }
+}
+
+
+
+
